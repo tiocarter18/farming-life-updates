@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.15.0",
-  "apk": "/downloads/Farming-Life-Simulator-v0.15.apk",
-  "sha256": "2602e4fa940178f4096998df0840e2e203e2ce52a58782946b14bb789ed656af",
-  "notes": "Movimentação de casas, campos plantados, árvores e estradas; botões redesenhados; ajuste da velocidade do tempo; chuva em todo o mapa com respingos."
+  "versionCode": 16,
+  "versionName": "0.16.0",
+  "apk": "/downloads/Farming-Life-Simulator-v0.16.apk",
+  "sha256": "91eaee79a088c7ea0e461b7625050159ebd29ccb50b52864093234d17b2a4b49",
+  "notes": "Realistic Graphics: primeira pessoa, câmera suave, quatro níveis gráficos, vento, nuvens, luz, veículos detalhados, água e poças com reflexos ambientais."
 }
