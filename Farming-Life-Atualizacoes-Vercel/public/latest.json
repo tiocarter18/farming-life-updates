@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.12.0",
-  "apk": "/downloads/Farming-Life-Simulator-v0.12.apk",
-  "sha256": "39741136459fff718be204d9ad243e705f551f5380683dbc621d7d7ea59439f3",
-  "notes": "Abertura 3D aprimorada: trator verde e amarelo John Deere, colheita, transferência de grãos e caminhão estilo Scania com carreta graneleira. Novos ângulos, sombras, poeira e detalhes."
+  "versionCode": 13,
+  "versionName": "0.13.0",
+  "apk": "/downloads/Farming-Life-Simulator-v0.13.apk",
+  "sha256": "0eb3ef770893e04164465c9b421e2f8b8347d30493c5fd5ac818f8d36ef9fbe1",
+  "notes": "Mapa ampliado (420 × 420), até 12 talhões e 36 construções, 8 novas construções, corte de árvores com animação, venda de madeira e serraria."
 }
