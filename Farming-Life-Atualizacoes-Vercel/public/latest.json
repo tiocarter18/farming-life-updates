@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11.0",
-  "apk": "/downloads/Farming-Life-Simulator-v0.11.apk",
-  "sha256": "fbd0ca5efb5fe1bc5426032ead1ba9ce18ab95f8b0dc6fcb6c60419af34b2850",
-  "notes": "Funcionários e salários, caminhões, novos terrenos, chuva e irrigação, criação de porcos, cavalos e ovelhas, colheitadeira e plantadeira."
+  "versionCode": 12,
+  "versionName": "0.12.0",
+  "apk": "/downloads/Farming-Life-Simulator-v0.12.apk",
+  "sha256": "39741136459fff718be204d9ad243e705f551f5380683dbc621d7d7ea59439f3",
+  "notes": "Abertura 3D aprimorada: trator verde e amarelo John Deere, colheita, transferência de grãos e caminhão estilo Scania com carreta graneleira. Novos ângulos, sombras, poeira e detalhes."
 }
