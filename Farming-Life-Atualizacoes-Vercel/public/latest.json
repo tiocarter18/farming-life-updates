@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "0.13.0",
-  "apk": "/downloads/Farming-Life-Simulator-v0.13.apk",
-  "sha256": "0eb3ef770893e04164465c9b421e2f8b8347d30493c5fd5ac818f8d36ef9fbe1",
-  "notes": "Mapa ampliado (420 × 420), até 12 talhões e 36 construções, 8 novas construções, corte de árvores com animação, venda de madeira e serraria."
+  "versionCode": 14,
+  "versionName": "0.14.0",
+  "apk": "/downloads/Farming-Life-Simulator-v0.14.apk",
+  "sha256": "152aff0b5afed334a6330f95c108a283955b313e8598b69aa92432c6c2ec46b1",
+  "notes": "Iluminação noturna, vila com pedestres, armazém ampliado, estradas construíveis de terra e concreto, calendário e estações do ano."
 }
