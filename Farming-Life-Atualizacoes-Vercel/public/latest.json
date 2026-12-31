@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8.0",
-  "apk": "/downloads/Farming-Life-Simulator-v0.8.apk",
-  "sha256": "e38aad5ee93780cf8a8863e91ec90262cccb1880111986a06341002d0dc87e21",
-  "notes": "Verificador de novas versões, download seguro do APK e notificações de atualização."
+  "versionCode": 9,
+  "versionName": "0.9.0",
+  "apk": "/downloads/Farming-Life-Simulator-v0.9.apk",
+  "sha256": "87d978f940d085ab6acd9dd7d83e490ac64de969cca4eb93bb493ca4340dd509",
+  "notes": "Novidade: som ao clicar nos botões do jogo, menus, câmera e atualizações. Respeita o volume e o modo silencioso."
 }
