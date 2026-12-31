@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.14.0",
-  "apk": "/downloads/Farming-Life-Simulator-v0.14.apk",
-  "sha256": "152aff0b5afed334a6330f95c108a283955b313e8598b69aa92432c6c2ec46b1",
-  "notes": "Iluminação noturna, vila com pedestres, armazém ampliado, estradas construíveis de terra e concreto, calendário e estações do ano."
+  "versionCode": 15,
+  "versionName": "0.15.0",
+  "apk": "/downloads/Farming-Life-Simulator-v0.15.apk",
+  "sha256": "2602e4fa940178f4096998df0840e2e203e2ce52a58782946b14bb789ed656af",
+  "notes": "Movimentação de casas, campos plantados, árvores e estradas; botões redesenhados; ajuste da velocidade do tempo; chuva em todo o mapa com respingos."
 }
