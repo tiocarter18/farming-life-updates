@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.20.0",
-  "apk": "/downloads/Farming-Life-Simulator-v0.20.apk",
-  "sha256": "375b936c8b360e9d07e50d4b82e93fcd052d0d47d0f99dd8fa9814d6de75c04e",
-  "notes": "Novos funcionários low-poly com chapéu de palha, macacão azul, bigode, luvas e botas. Plantio automático e animações mantidos."
+  "versionCode": 21,
+  "versionName": "0.21.0",
+  "apk": "/downloads/Farming-Life-Simulator-v0.21.apk",
+  "sha256": "f36a44f45fe3ee90f2bd16e4e219b1465d6c5b98d7c2ab77ebd87cb673df110a",
+  "notes": "Interface compacta, menus organizados e movimentação direta de casas, árvores, estradas e talhões pelo mapa."
 }
