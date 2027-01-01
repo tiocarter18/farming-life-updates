@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.19.0",
-  "apk": "/downloads/Farming-Life-Simulator-v0.19.apk",
-  "sha256": "7e6ecefba7a98e4c8419720d5eeaeea6a3df2ca0b033dcd0e2b6d04a4d254d9f",
-  "notes": "Fazenda viva: funcionários plantam automaticamente, tratores trabalham em paralelo, terreno e nuvens melhorados e mitigação da cintilação Ultra."
+  "versionCode": 20,
+  "versionName": "0.20.0",
+  "apk": "/downloads/Farming-Life-Simulator-v0.20.apk",
+  "sha256": "375b936c8b360e9d07e50d4b82e93fcd052d0d47d0f99dd8fa9814d6de75c04e",
+  "notes": "Novos funcionários low-poly com chapéu de palha, macacão azul, bigode, luvas e botas. Plantio automático e animações mantidos."
 }
