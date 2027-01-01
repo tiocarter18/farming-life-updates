@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.18.0",
-  "apk": "/downloads/Farming-Life-Simulator-v0.18.apk",
-  "sha256": "2878972f3d82ebb3e3f13f649b84e3ae7094f2d642aba560915e12b8c593831f",
-  "notes": "Performance Update: metas de FPS, otimização adaptativa, resolução dinâmica, árvores com LOD, vegetação em setores e sombras/chuva otimizadas."
+  "versionCode": 19,
+  "versionName": "0.19.0",
+  "apk": "/downloads/Farming-Life-Simulator-v0.19.apk",
+  "sha256": "7e6ecefba7a98e4c8419720d5eeaeea6a3df2ca0b033dcd0e2b6d04a4d254d9f",
+  "notes": "Fazenda viva: funcionários plantam automaticamente, tratores trabalham em paralelo, terreno e nuvens melhorados e mitigação da cintilação Ultra."
 }
