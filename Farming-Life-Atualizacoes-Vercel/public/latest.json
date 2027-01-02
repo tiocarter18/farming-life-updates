@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.21.0",
-  "apk": "/downloads/Farming-Life-Simulator-v0.21.apk",
-  "sha256": "f36a44f45fe3ee90f2bd16e4e219b1465d6c5b98d7c2ab77ebd87cb673df110a",
-  "notes": "Interface compacta, menus organizados e movimentação direta de casas, árvores, estradas e talhões pelo mapa."
+  "versionCode": 22,
+  "versionName": "0.22.0",
+  "apk": "/downloads/Farming-Life-Simulator-v0.22.apk",
+  "sha256": "65fe70e539656b518df8d538225eccb319e062677ee998c828e874e6f0850daf",
+  "notes": "Trator clássico verde e amarelo, navegação com preferência por estradas, colisões entre máquinas, pessoas e obstáculos, e recálculo de rotas."
 }
